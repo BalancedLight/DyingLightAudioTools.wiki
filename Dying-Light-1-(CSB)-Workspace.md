@@ -1,4 +1,11 @@
 # CSB Workspace (Dying Light 1)
+## Layout
+![alt](https://i.imgur.com/OW9JQXU.png)
+
+* Menu bar: file actions, settings, workspace tabs, and help.
+* Main workspace area: the active editor or browser for the selected game family.
+* Selection/details panel: shows the fields or metadata for the selected row.
+* Console/log area: shows status output and can be reopened from Tabs > Open Console.
 
 ## Import files into a DL1 project
 

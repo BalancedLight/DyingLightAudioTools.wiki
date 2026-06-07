@@ -29,6 +29,12 @@
 * Search and sorting work on the visible list without destroying the original entry order underneath.
 * If you change selection with unsaved field edits, Dying Audio warns you before losing them.
 
+## Speech Pattern Bank creation
+
+1. Toggle "_Generate SPB_"
+2. Select your text source by clicking the "_Browse_" button
+3. Continue to build your bank
+
 ## Export and build
 
 * Use File > Save CSB to write the current project as a CSB file.

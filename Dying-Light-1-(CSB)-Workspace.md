@@ -35,6 +35,8 @@
 2. Select your text source by clicking the "_Browse_" button
 3. Continue to build your bank
 
+Be sure to add your bank to your `audiodata_workshop.scr`/`audiodata.scr` via a `LoadLocalisedBank()`
+
 ## Export and build
 
 * Use File > Save CSB to write the current project as a CSB file.
